@@ -1,0 +1,28 @@
+{
+  "slug": "downloads-folder-taking-up-space-mac",
+  "publish_date": "2026-12-18",
+  "requires": null,
+  "inbound_links": [
+    {
+      "file": "blog/treemap-icicle-vs-sunburst.html",
+      "find": "It's unmissable.",
+      "replace": "It's unmissable, and on many Macs it turns out to be <a href=\"/blog/downloads-folder-taking-up-space-mac\">the Downloads folder</a>."
+    },
+    {
+      "file": "blog/living-with-256gb-mac.html",
+      "find": "downloads nobody opened again.",
+      "replace": "<a href=\"/blog/downloads-folder-taking-up-space-mac\">downloads nobody opened again</a>."
+    },
+    {
+      "file": "blog/purgeable-space-mac.html",
+      "find": "old installers, downloads, video, virtual machines",
+      "replace": "old installers, <a href=\"/blog/downloads-folder-taking-up-space-mac\">downloads</a>, video, virtual machines"
+    },
+    {
+      "file": "blog/free-space-dropped-after-macos-update.html",
+      "find": "Old iPhone backups, old installers, downloads and video are the usual winners.",
+      "replace": "Old iPhone backups, old installers, <a href=\"/blog/downloads-folder-taking-up-space-mac\">downloads</a> and video are the usual winners."
+    }
+  ],
+  "x_post": "Nothing in macOS ever empties Downloads. Mine held 12 GB in 677 items, and it was not the installers (0.2 GB): it was a few folders unpacked from archives, the zips long gone. How to find the big things fast and clear it safely."
+}

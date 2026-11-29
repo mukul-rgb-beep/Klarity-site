@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Application Support on a Mac: Is It Safe to Delete?</title>
+<meta name="description" content="What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.">
+<meta name="keywords" content="application support mac, application support folder mac, is it safe to delete application support, library application support taking up space, application support folder size, klarity disk">
+<meta name="author" content="Mukul Mehra">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.klaritydisk.com/blog/application-support-folder-mac">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Application Support on a Mac: Is It Safe to Delete?">
+<meta property="og:description" content="What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.">
+<meta property="og:url" content="https://www.klaritydisk.com/blog/application-support-folder-mac">
+<meta property="og:image" content="https://www.klaritydisk.com/og-image.png?v=20260906">
+<meta property="og:site_name" content="Klarity">
+<meta property="article:published_time" content="2026-12-11">
+<meta property="article:author" content="Mukul Mehra">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Application Support on a Mac: Is It Safe to Delete?">
+<meta name="twitter:description" content="What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.">
+<meta name="twitter:image" content="https://www.klaritydisk.com/og-image.png?v=20260906">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Application Support on a Mac: Is It Safe to Delete?", "description": "What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.", "image": "https://www.klaritydisk.com/img/1.3.1/library.webp", "author": {"@type": "Person", "name": "Mukul Mehra"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "publisher": {"@type": "Organization", "name": "Klarity", "logo": {"@type": "ImageObject", "url": "https://www.klaritydisk.com/icon-180.png"}}, "mainEntityOfPage": "https://www.klaritydisk.com/blog/application-support-folder-mac"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Klarity", "item": "https://www.klaritydisk.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.klaritydisk.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Application Support on a Mac: Is It Safe to Delete?", "item": "https://www.klaritydisk.com/blog/application-support-folder-mac"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the Application Support folder on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "It is the folder in your Library where apps keep their working data: downloaded components, databases, profiles, plug-ins and offline content. Each app gets its own folder, usually named after the app or its maker. It is real data, not cache."}}, {"@type": "Question", "name": "Is it safe to delete Application Support on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "Not the whole folder, and not the folders of apps you use: they can hold settings, history and content that exist nowhere else. It is usually safe to move the folder of an app you have removed to the Trash, as long as no other app from the same maker still uses it."}}, {"@type": "Question", "name": "Why is my Application Support folder so big?", "acceptedAnswer": {"@type": "Answer", "text": "Usually because of a few apps that download things, such as browsers, chat and meeting apps, AI apps and games, plus folders left by apps you removed. iPhone and iPad backups made with the Finder are kept here too, in a folder called MobileSync, and can be tens of gigabytes."}}, {"@type": "Question", "name": "Where is the Application Support folder on a Mac?", "acceptedAnswer": {"@type": "Answer", "text": "In the Library folder in your home folder, which the Finder hides: in the Finder, choose Go, Go to Folder, and type ~/Library/Application Support. A second one at /Library/Application Support holds things installed for every user; leave that one alone."}}, {"@type": "Question", "name": "What is the difference between Application Support and Caches?", "acceptedAnswer": {"@type": "Answer", "text": "Caches holds copies an app can make again, so clearing it is safe. Application Support holds the app’s own data, often the only copy, so deleting it can lose settings, history or content."}}, {"@type": "Question", "name": "Does deleting an app remove its Application Support folder?", "acceptedAnswer": {"@type": "Answer", "text": "No. macOS leaves the folder in place so the app finds its data again if you reinstall it. Remove it yourself if you will not reinstall the app."}}]}</script>
+
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icon-16.png">
+
+<link rel="stylesheet" href="/css/site.css?v=202611211">
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<nav class="nav" id="mainNav" aria-label="Main">
+  <div class="wrap nav-inner">
+    <a href="/" class="nav-logo">
+      <svg width="24" height="24" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <rect x="8" y="8" width="50" height="48" rx="5" fill="#3ECFCF"/>
+        <rect x="62" y="8" width="50" height="26" rx="5" fill="#5B8DEF"/>
+        <rect x="62" y="38" width="50" height="18" rx="5" fill="#47E0B0"/>
+        <rect x="8" y="60" width="30" height="52" rx="5" fill="#5B8DEF"/>
+        <rect x="42" y="60" width="24" height="52" rx="5" fill="#3ECFCF"/>
+        <rect x="70" y="60" width="42" height="28" rx="5" fill="#7BA4F7"/>
+        <rect x="70" y="92" width="42" height="20" rx="5" fill="#3ECFCF"/>
+      </svg>
+      Klarity
+    </a>
+    <button class="nav-burger" id="navBurger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/#features">Features</a></li>
+      <li><a href="/#compare">Compare</a></li>
+      <li><a href="/blog/" aria-current="page">Blog</a></li>
+      <li><a href="/changelog">Changelog</a></li>
+      <li><a href="/support">Support</a></li>
+      <li><a href="/go/nav" rel="nofollow" class="nav-cta">Download</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<main class="article-page">
+  <div class="article-header">
+    <a href="/blog/" class="article-back"><span>&larr;</span> Back to Blog</a>
+    <div class="article-meta">
+      <span class="article-tag">Guide</span>
+      <span class="article-date">December 11, 2026</span>
+      <span class="article-date">Mukul Mehra &middot; 6 min read</span>
+    </div>
+    <h1>Application Support on a Mac: Is It Safe to Delete?</h1>
+    <p class="article-subtitle">One of the biggest folders in your hidden Library, and one of the least understood. What apps keep in Application Support, why it grows, and how to tell what can go.</p>
+  </div>
+
+  <div class="article-divider"><hr></div>
+
+  <div class="article-body">
+
+    <div class="callout">
+      <div class="callout-title">The short answer</div>
+      <p>Application Support, in the Library folder in your home folder, is where apps keep their working data: downloaded components, databases, profiles and offline content. It is real data, not cache, so do not empty it. What is safe:</p>
+      <ol>
+        <li><strong>Folders of apps you have removed</strong> and will not reinstall.</li>
+        <li><strong>Big folders you can shrink from inside the app,</strong> such as old device backups, offline downloads or extra profiles.</li>
+      </ol>
+      <p>Leave folders that belong to apps you use, anything named com.apple, and anything you cannot name.</p>
+    </div>
+
+    <h2>What Application Support is</h2>
+
+    <p>Every app needs somewhere to keep the things it makes and downloads that are not your documents: a browser&rsquo;s profiles and extensions, a chat app&rsquo;s message database, a game&rsquo;s downloaded levels, an app&rsquo;s plug-ins. On a Mac, that place is <code>~/Library/Application Support</code>, one folder per app, usually named after the app or its maker.</p>
+
+    <p>That is what makes it different from Caches next door. A cache is a copy the app can make again. Application Support often holds the only copy: delete a chat app&rsquo;s folder and its history can go with it; delete a browser&rsquo;s and you lose its profiles, extensions and saved sessions.</p>
+
+    <p>There is a second Application Support folder at the top of the disk, <code>/Library/Application Support</code>, for things apps install for every user of the Mac. Leave that one to the apps that made it.</p>
+
+    <h2>Why it gets so big</h2>
+
+    <p>On my Mac, when I measured it for this post, Application Support held 29&nbsp;GB in 142 folders. Three apps made up most of it: one AI desktop app on its own took 12.7&nbsp;GB, Google&rsquo;s apps, mostly Chrome, 7.3&nbsp;GB, and Zoom 1.1&nbsp;GB. Then came a long tail of small folders, many from apps I removed long ago.</p>
+
+    <p>That pattern is typical. A few apps that download things grow without limit, and a great many folders from old apps sit there quietly, because macOS does not remove them when the app goes. One more often turns up here: your iPhone and iPad backups, which the Finder keeps in a folder called MobileSync inside Application Support, often 10 to 50&nbsp;GB each. <a href="/blog/old-iphone-backups-mac">Old iPhone backups on a Mac</a> covers those.</p>
+
+    <h2>See which folders are big, and which are old</h2>
+
+    <p>The Finder shows Application Support as a long list of names without sizes. <a href="/go/blog" rel="nofollow">Klarity</a>, the <a href="https://www.klaritydisk.com/">Mac disk space analyzer</a> I build, draws it as a map: every folder is a rectangle sized by the space it takes. Click <strong>Library</strong> in the sidebar, give Klarity access once if it asks, and double-click <strong>Application Support</strong>.</p>
+
+    <p>Each rectangle is also coloured by how long since it last changed, from blue for this month, through green, gold and orange, to red for three years or more. Blue is an app you use. Red is a folder nothing has touched in years, very often from an app that is gone. Big and red is the combination worth a closer look.</p>
+
+    <figure>
+      <a class="shot-link" href="/go/blog" rel="nofollow"><img src="/img/1.3.1/library.webp" alt="Klarity 1.3.1 scanning the Library folder: Developer, Application Support, Caches and Containers drawn as rectangles sized by the space they use" width="2648" height="1952" loading="lazy"><span class="visually-hidden">View Klarity Disk on the Mac App Store</span></a>
+      <figcaption>Klarity pointed at the Library folder. Application Support is one of the big rectangles; double-click it to see which apps fill it.</figcaption>
+    </figure>
+
+    <aside class="app-card" aria-label="Klarity Disk on the Mac App Store">
+      <img class="app-card-icon" src="/icon-180.png" width="56" height="56" alt="" loading="lazy">
+      <div class="app-card-text">
+        <p class="app-card-name">Klarity Disk</p>
+        <p class="app-card-line">See which apps fill Application Support, and which folders have not been touched in years.</p>
+        <p class="app-card-fine">$6.99 once &middot; no subscription &middot; macOS 14.6 or later</p>
+      </div>
+      <div class="app-card-actions">
+        <a class="cta-button" href="/go/blog" rel="nofollow">View on the Mac App Store</a>
+        <a class="app-card-send" href="mailto:?subject=Klarity%20Disk%20for%20my%20Mac&amp;body=Open%20this%20on%20the%20Mac%3A%0Ahttps%3A%2F%2Fwww.klaritydisk.com%2Fgo%2Fblog%0A%0AFrom%3A%20https%3A%2F%2Fwww.klaritydisk.com%2Fblog%2Fapplication-support-folder-mac" data-send-mac data-url="https://www.klaritydisk.com/go/blog" data-title="Klarity Disk for Mac">Send this to my Mac</a>
+      </div>
+    </aside>
+
+    <p>Because this folder holds real data, Klarity is deliberately cautious with it. Before it moves anything from Application Support it shows an extra warning that you have to get past, with Cancel as the default, and a folder of 1&nbsp;GB or more needs a deliberate slide to confirm. It only ever moves things to the Trash, never deletes outright.</p>
+
+    <h2>What is safe to delete</h2>
+
+    <p><strong>Usually safe: the folder of an app you have removed</strong>, when you will not reinstall it and no other app from the same maker still uses the folder. Move it to the Trash and wait a week before you empty the Trash.</p>
+
+    <p><strong>Safe, from inside the app: whatever the app lets you clear.</strong> Many big folders are big for a reason you can manage in the app itself: offline downloads in a music or video app, old profiles in a browser, device backups in the Finder&rsquo;s own list. Doing it from the app keeps the app&rsquo;s records straight.</p>
+
+    <p><strong>Not safe:</strong></p>
+
+    <ul>
+      <li><strong>The folders of apps you use.</strong> You may lose settings, history, sign-ins or content that exists nowhere else.</li>
+      <li><strong>Anything named com.apple.</strong> Those belong to macOS and Apple&rsquo;s apps, including ones with no icon.</li>
+      <li><strong>The Application Support folder itself.</strong> Every app on your Mac would lose its data at once.</li>
+      <li><strong>Anything you cannot name.</strong> Search the web for the folder&rsquo;s name first. If you still cannot tell, leave it.</li>
+    </ul>
+
+    <h2>A quick routine</h2>
+
+    <ol>
+      <li>Open Application Support and ignore everything small.</li>
+      <li>For each big folder, name the app. If you use it, shrink it from inside the app or leave it.</li>
+      <li>If the app is gone and the folder is old, move the folder to the Trash.</li>
+      <li>Empty the Trash a week later, once nothing has complained.</li>
+    </ol>
+
+    <p>Application Support is one of several folders that make up the grey <a href="/blog/what-is-system-data-on-mac">System Data</a> bar. For the rest: <a href="/blog/group-containers-mac">Group Containers</a>, <a href="/blog/application-support-folder-mac">clearing caches</a>, and <a href="/blog/uninstall-apps-mac">uninstalling apps completely</a>.</p>
+
+    <div class="article-cta article-cta-mid">
+      <div class="article-cta-inner">
+        <h3>See your disk. Clearly.</h3>
+        <p>$6.99 one-time &middot; macOS 14.6+ &middot; Apple Silicon &amp; Intel</p>
+        <a href="/go/blog" rel="nofollow" class="cta-button">Download on Mac App Store</a>
+      </div>
+    </div>
+
+    <h2>Questions people ask</h2>
+
+    <h3 class="faq-q">What is the Application Support folder on a Mac?</h3>
+    <p>It is the folder in your Library where apps keep their working data: downloaded components, databases, profiles, plug-ins and offline content. Each app gets its own folder, usually named after the app or its maker. It is real data, not cache.</p>
+
+    <h3 class="faq-q">Is it safe to delete Application Support on a Mac?</h3>
+    <p>Not the whole folder, and not the folders of apps you use: they can hold settings, history and content that exist nowhere else. It is usually safe to move the folder of an app you have removed to the Trash, as long as no other app from the same maker still uses it.</p>
+
+    <h3 class="faq-q">Why is my Application Support folder so big?</h3>
+    <p>Usually because of a few apps that download things, such as browsers, chat and meeting apps, AI apps and games, plus folders left by apps you removed. iPhone and iPad backups made with the Finder are kept here too, in a folder called MobileSync, and can be tens of gigabytes.</p>
+
+    <h3 class="faq-q">Where is the Application Support folder on a Mac?</h3>
+    <p>In the Library folder in your home folder, which the Finder hides: in the Finder, choose Go, Go to Folder, and type ~/Library/Application Support. A second one at /Library/Application Support holds things installed for every user; leave that one alone.</p>
+
+    <h3 class="faq-q">What is the difference between Application Support and Caches?</h3>
+    <p>Caches holds copies an app can make again, so clearing it is safe. Application Support holds the app&rsquo;s own data, often the only copy, so deleting it can lose settings, history or content.</p>
+
+    <h3 class="faq-q">Does deleting an app remove its Application Support folder?</h3>
+    <p>No. macOS leaves the folder in place so the app finds its data again if you reinstall it. Remove it yourself if you will not reinstall the app.</p>
+
+    <p>&mdash; Mukul</p>
+
+  </div>
+  <div class="related-posts">
+    <h3>More from the Klarity Blog</h3>
+    <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1rem;">
+      <li><a href="/blog/group-containers-mac">Group Containers on a Mac: What Is Safe to Delete? &rarr;</a></li>
+      <li><a href="/blog/uninstall-apps-mac">How to Uninstall Apps on a Mac Completely, Leftovers Too &rarr;</a></li>
+      <li><a href="/blog/old-iphone-backups-mac">Old iPhone Backups Filling Your Mac? Find and Clear Them &rarr;</a></li>
+      <li><a href="/blog/clear-cache-on-mac">How to Clear Cache on a Mac: What Is Safe, What Comes Back &rarr;</a></li>
+      <li><a href="/blog/what-is-system-data-on-mac">What Is “System Data” on a Mac, and What’s Safe to Clear? &rarr;</a></li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-copy">© 2025–2026 Mukul Mehra. All rights reserved.</span>
+    <ul class="footer-links">
+      <li><a href="/guide">User Guide</a></li>
+      <li><a href="/support">Support</a></li>
+      <li><a href="/changelog">Changelog</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/daisydisk-alternative">DaisyDisk alternative</a></li>
+      <li><a href="/press">Press</a></li>
+      <li><a href="/age-suitability">Age Suitability</a></li>
+      <li><a href="/privacy">Privacy Policy</a></li>
+      <li><a href="/terms">Terms of Use</a></li>
+    </ul>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var b=document.getElementById('navBurger'),l=document.getElementById('navLinks');
+  if(!b||!l)return;
+  function close(){l.classList.remove('open');b.setAttribute('aria-expanded','false')}
+  b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  l.addEventListener('click',function(e){if(e.target.tagName==='A')close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){close();b.focus()}});
+})();
+
+</script>
+</body>
+</html>
