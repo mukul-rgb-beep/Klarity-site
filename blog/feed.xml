@@ -6,7 +6,14 @@
     <atom:link href="https://www.klaritydisk.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Plain-language guides to Mac storage: what is filling your disk and how to get space back.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 03:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Coming in Klarity Disk 1.4: a scan about 4× faster</title>
+      <link>https://www.klaritydisk.com/blog/klarity-disk-1-4-faster-scan</link>
+      <guid isPermaLink="true">https://www.klaritydisk.com/blog/klarity-disk-1-4-faster-scan</guid>
+      <pubDate>Mon, 30 Nov 2026 03:30:00 +0000</pubDate>
+      <description>Coming in Klarity Disk 1.4: in our tests the new scanner is about 4× faster and needs under half the memory on a full-depth scan. The figures and limits.</description>
+    </item>
     <item>
       <title>Messages Taking Up Space on Your Mac? Clear It Safely</title>
       <link>https://www.klaritydisk.com/blog/messages-taking-up-space-mac</link>
@@ -61,7 +68,7 @@
       <link>https://www.klaritydisk.com/blog/xcode-taking-up-space-mac</link>
       <guid isPermaLink="true">https://www.klaritydisk.com/blog/xcode-taking-up-space-mac</guid>
       <pubDate>Tue, 17 Nov 2026 03:30:00 +0000</pubDate>
-      <description>Xcode can fill tens of gigabytes. What DerivedData, archives, device support and simulators are, which ones rebuild themselves, and how to clear them.</description>
+      <description>How big is Xcode? The app is under 4 GB, but simulators, runtimes, device support and build files can pass 150 GB. Which are safe to clear, and how.</description>
     </item>
     <item>
       <title>Old iPhone Backups Filling Your Mac? Find and Clear Them</title>
@@ -82,7 +89,7 @@
       <link>https://www.klaritydisk.com/blog/purgeable-space-mac</link>
       <guid isPermaLink="true">https://www.klaritydisk.com/blog/purgeable-space-mac</guid>
       <pubDate>Fri, 06 Nov 2026 03:30:00 +0000</pubDate>
-      <description>Finder says there is room, the installer disagrees. What purgeable space on a Mac is made of, why it will not clear in time, and how to make real room.</description>
+      <description>Purgeable space is room macOS says it can free by itself: Time Machine snapshots, iCloud copies and caches. Why it will not clear in time, and how to clear it.</description>
     </item>
     <item>
       <title>Rosetta Ends After macOS 27: Clear Out Your Intel Apps</title>
