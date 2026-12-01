@@ -124,7 +124,7 @@
       <link>https://www.klaritydisk.com/blog/time-capsule-macos-27</link>
       <guid isPermaLink="true">https://www.klaritydisk.com/blog/time-capsule-macos-27</guid>
       <pubDate>Mon, 19 Oct 2026 03:30:00 +0000</pubDate>
-      <description>macOS 27 can't back up to a Time Capsule any more. What Apple says to use instead, how to set up a new Time Machine drive, and what to check first.</description>
+      <description>No: macOS 27 dropped AFP, the protocol Time Machine uses to reach an AirPort Time Capsule. What Apple says to use instead, and how to set up a new backup drive.</description>
     </item>
     <item>
       <title>What's Taking Up Space on My External Drive on a Mac?</title>
