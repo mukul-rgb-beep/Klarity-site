@@ -9,7 +9,7 @@ from blogpub.apply import ApplyError, apply_package
 from blogpub.package import load_packages
 from blogpub.post import parse_post
 from blogpub.tree import Tree
-from tests.helpers import DIRNAME, make_package, make_post, make_site
+from tests.helpers import DESC, HEADLINE, DIRNAME, make_package, make_post, make_site
 
 
 class ApplyTest(unittest.TestCase):
@@ -86,6 +86,24 @@ class ApplyTest(unittest.TestCase):
         (self.root / "sitemap.xml").write_text((self.root / "sitemap.xml").read_text().replace("/blog/c<", "/blog/zz<"))
         with self.assertRaises(ApplyError):
             self.run_apply()
+
+    def test_llms_txt_gets_the_post(self):
+        (self.root / "llms.txt").write_text("# Klarity\n\n## Guides\n\n- [A](https://www.klaritydisk.com/blog/a): a\n- [All posts](https://www.klaritydisk.com/blog/)\n")
+        tree, _ = self.run_apply()
+        llms = tree.read("llms.txt")
+        line = f"- [{HEADLINE}](https://www.klaritydisk.com/blog/test-post): {DESC}\n"
+        self.assertIn(line + "- [All posts](", llms)
+        self.assertEqual(llms.count("/blog/test-post"), 1)
+
+    def test_llms_txt_without_all_posts_line_raises(self):
+        (self.root / "llms.txt").write_text("# Klarity\n")
+        with self.assertRaises(ApplyError):
+            self.run_apply()
+
+    def test_no_llms_txt_is_fine(self):
+        tree, _ = self.run_apply()
+        self.assertFalse(tree.exists("llms.txt"))
+
 
 
 if __name__ == "__main__":
