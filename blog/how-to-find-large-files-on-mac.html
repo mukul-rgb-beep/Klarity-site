@@ -108,6 +108,10 @@
       <li>Click the Size column header to sort largest first. Wait; on a big folder the sizes fill in over a minute or two.</li>
       <li>Open the largest folder and repeat.</li>
     </ol>
+    <figure class="figure-narrow">
+      <img src="/blog/finder-view-options-calculate-all-sizes.webp" alt="Finder&rsquo;s View Options panel with &ldquo;Calculate all sizes&rdquo; ticked." width="236" height="247" loading="lazy">
+      <figcaption>Step 2: in list view, press Cmd + J and tick &ldquo;Calculate all sizes&rdquo;.</figcaption>
+    </figure>
 
     <p>The limitation is obvious once you try it on your Home folder: you are drilling blind, one level at a time, and each level takes a recalculation. It also cannot see inside the hidden <code>~/Library</code> unless you press Cmd + Shift + . to show hidden files first.</p>
 
@@ -121,6 +125,10 @@
       <li>Set the condition to <strong>is greater than</strong> and type a threshold. 500&nbsp;MB is a good start; 1&nbsp;GB if the disk is very full.</li>
       <li>Switch to list view and sort the results by Size.</li>
     </ol>
+    <figure>
+      <img src="/blog/finder-search-file-size-over-1gb.webp" alt="Finder search bar with the rule File Size is greater than 1 GB." width="648" height="146" loading="lazy">
+      <figcaption>Steps 2 and 3: choose Other&hellip; in the first menu, pick File Size, then set &ldquo;is greater than&rdquo; and GB. This search is on a demo folder called Home; choose This Mac to search everything. Matching files are listed below the rule.</figcaption>
+    </figure>
 
     <p>This finds forgotten disk images, old screen recordings and exported video well. It misses two things: folders made of thousands of small files (caches, node_modules, photo libraries, which Finder treats as one package), and anything Spotlight has not indexed, including most of <code>~/Library</code>. If the small files come from coding with AI tools, <a href="/blog/ai-coding-tools-mac-storage">this guide shows where they collect</a>.</p>
 
@@ -144,8 +152,8 @@
     </ol>
 
     <figure>
-      <a class="shot-link" href="/go/blog" rel="nofollow"><img src="/img/1.3.1/large-files.webp" alt="Klarity&rsquo;s Large Files list for a Movies folder, sorted Largest first: 85 files, each with its folder, how long since it changed and its size, with a 5.46 GB video selected" width="2648" height="1952" loading="lazy"><span class="visually-hidden">View Klarity Disk on the Mac App Store</span></a>
-      <figcaption>The Large files list for a Movies folder, largest first.</figcaption>
+      <a class="shot-link" href="/go/blog" rel="nofollow"><img src="/blog/klarity-large-files.webp" alt="Klarity&rsquo;s Large Files list for a home folder: 200 files, 215.51 GB, led by Xcode_15.4.xip at 8.05 GB, a macOS installer disk image at 7.52 GB and six Windows virtual disk pieces of 7.3 GB." width="1108" height="976" loading="lazy"><span class="visually-hidden">View Klarity Disk on the Mac App Store</span></a>
+      <figcaption>The Large files list for a home folder, largest first, each file with its age.</figcaption>
     </figure>
 
     <aside class="app-card" aria-label="Klarity Disk on the Mac App Store">
