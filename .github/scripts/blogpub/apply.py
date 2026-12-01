@@ -6,6 +6,7 @@ import re
 
 from blogpub.feed import FEED, build_feed
 from blogpub.home import HOME, latest_row, with_latest_row
+from blogpub.llms import LLMS, with_post
 from blogpub.share import add_share_bar
 from blogpub import MARKER, SITE, url_for
 
@@ -104,7 +105,14 @@ def apply_package(tree, pkg, meta, day: str) -> list[str]:
     # 7. RSS feed, rebuilt from the updated blog index
     tree.write(FEED, build_feed(tree))
 
-    # 8. The package itself goes (git history keeps it)
+    # 8. llms.txt: list the post for AI answer engines (skipped when the site has no llms.txt)
+    if tree.exists(LLMS):
+        llms = with_post(tree.read(LLMS), meta.headline, url, meta.meta.get("description", ""))
+        if llms is None:
+            raise ApplyError(f"{LLMS} must contain the '- [All posts](' line exactly once")
+        tree.write(LLMS, llms)
+
+    # 9. The package itself goes (git history keeps it)
     for f in tree.files_under(pkg.path):
         tree.delete(f)
     return inbound_urls

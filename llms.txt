@@ -30,9 +30,26 @@ Key facts:
 - [What is taking up space on an external drive?](https://www.klaritydisk.com/blog/external-drive-full-mac)
 - [Time Capsule on macOS 27](https://www.klaritydisk.com/blog/time-capsule-macos-27): what to use for Time Machine now
 - [Treemap vs sunburst](https://www.klaritydisk.com/blog/treemap-icicle-vs-sunburst): which disk map finds big files faster, with the perception research
+- [Vibe Coding Is Filling Your Mac: Where the Space Goes](https://www.klaritydisk.com/blog/ai-coding-tools-mac-storage): AI coding tools leave extra project copies, packages, builds and session records on your Mac. Where they sit, how to see them, and what comes back.
+- [Apple Intelligence Storage on Mac: Why It Takes 20–30 GB](https://www.klaritydisk.com/blog/apple-intelligence-storage-mac): macOS 27 downloads Apple Intelligence by itself, often 20 to 30 GB, not Apple's 14. How to check yours, what you can't change, and what to clear instead.
+- [Docker and VM Disk Images on a Mac: What They Really Use](https://www.klaritydisk.com/blog/docker-vm-disk-images-mac): Docker Desktop and virtual machine files can look like 64 GB in Finder but use far less. See what they really take, and shrink them inside each app.
+- [Free Space Dropped After a macOS Update? Wait a Day](https://www.klaritydisk.com/blog/free-space-dropped-after-macos-update): Lost tens of gigabytes after a macOS update? Much of it comes back by itself. What macOS holds on to, why the free-space numbers disagree, and when to act.
+- [How Much Mac Storage Do You Need? Measure Before You Buy](https://www.klaritydisk.com/blog/how-much-storage-mac-buy): 256 GB, 512 GB or 1 TB? Measure what is on your Mac now, see what is still growing and what could live elsewhere, then buy the storage you will use.
+- [Rosetta Ends After macOS 27: Clear Out Your Intel Apps](https://www.klaritydisk.com/blog/intel-apps-rosetta-macos-27): macOS 27 is the last Mac release to run Intel-only apps. How to see which of yours need Rosetta, what to update or replace, and how to clear out the rest.
+- [Managing Storage on a 256GB MacBook, Day to Day](https://www.klaritydisk.com/blog/living-with-256gb-mac): Is 256GB enough for a Mac? It can be, if you can see what is growing. A monthly habit that keeps a base-model Mac from filling up, without a panic purge.
+- [Mac Storage Full After an Update? Why and How to Get It Back](https://www.klaritydisk.com/blog/mac-storage-full-after-update): Do macOS updates take up storage? Yes: snapshots, the installer and rebuilding caches can take 30 GB overnight. What comes back by itself, and what to clear.
+- [macOS 27.3 Beta: What Changes for Storage](https://www.klaritydisk.com/blog/macos-27-3-beta-storage): What the macOS 27.3 Golden Gate beta changes for your Mac's storage: nothing in Apple's notes so far, except how apps get access to your files.
+- [Messages Taking Up Space on Your Mac? Clear It Safely](https://www.klaritydisk.com/blog/messages-taking-up-space-mac): Messages keeps years of photos and videos on your Mac. See how much space it really takes, then clear it with Messages’ own tools, not by hand in Finder.
+- [Old iPhone Backups Filling Your Mac? Find and Clear Them](https://www.klaritydisk.com/blog/old-iphone-backups-mac): Old iPhone and iPad backups can quietly fill tens of gigabytes on a Mac. Where Finder keeps them, how to spot stale ones, and how to delete them safely.
+- [Why Your Photos Library Takes So Much Space on a Mac](https://www.klaritydisk.com/blog/photos-library-taking-space-mac): Why the Photos library grows so large on a Mac, what Optimize Mac Storage really does, how to find old forgotten libraries, and how to move one safely.
+- [Spotlight Index Taking Up Space on a Mac? What to Do](https://www.klaritydisk.com/blog/spotlight-index-taking-space-mac): After a macOS update, Spotlight rebuilds its index and free space can drop for days. What Apple says, what to leave alone, keeping folders out of search.
+- [How Big Is Xcode? 4 GB App, 150+ GB of Files You Can Clear](https://www.klaritydisk.com/blog/xcode-taking-up-space-mac): How big is Xcode? The app is under 4 GB, but simulators, runtimes, device support and build files can pass 150 GB. Which are safe to clear, and how.
 - [All posts](https://www.klaritydisk.com/blog/)
 
 ## Optional
 
 - [What Macworld's review changed](https://www.klaritydisk.com/blog/klarity-disk-macworld-review)
 - [Why I built Klarity](https://www.klaritydisk.com/blog/why-i-built-klarity)
+- [How I Built Glassmorphism on macOS 14 While Apple Requires macOS 26](https://www.klaritydisk.com/blog/building-liquid-glass-ui-macos): Apple's Liquid Glass looks great, but .glassEffect() needs macOS 26. Here's how I built a complete glass design system for a shipping Mac app using only SwiftUI primitives available on macOS 14+.
+- [Klarity 1.3: Why Move to Trash Used to Fail, and What I Changed](https://www.klaritydisk.com/blog/klarity-1-3-one-time-disk-access): Klarity 1.3 makes Move to Trash work everywhere. Why an App Store app cannot touch your files until you point at them, explained without jargon.
+- [Coming in Klarity Disk 1.4: a scan about 4× faster](https://www.klaritydisk.com/blog/klarity-disk-1-4-faster-scan): Coming in Klarity Disk 1.4: in our tests the new scanner is about 4× faster and needs under half the memory on a full-depth scan. The figures and limits.
