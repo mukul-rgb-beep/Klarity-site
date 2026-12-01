@@ -93,6 +93,10 @@
     <h2>Why this is harder than it should be</h2>
 
     <p>A Mac does not have a &ldquo;show me my biggest files&rdquo; button. Storage settings gives you categories, not files. Finder can sort a single folder by size but not a whole disk. Spotlight can search by size, but it only searches what it has indexed and it will not tell you which <em>folder</em> is the problem. So the honest answer is that there are three main ways to do this, from slowest to fastest, plus a Terminal command if you are comfortable there. Pick based on how much you need to find.</p>
+    <figure>
+      <img src="/blog/diagram-how-to-find-large-files-on-mac-1.svg" alt="A table of four methods. Finder list view: big folders when you already suspect one; one level at a time, the slowest. Finder search by size: single large files across This Mac; misses folders of small files and most of Library. Disk analyser: the whole disk, drawn to scale in one scan; a separate app. Terminal: files over 1 GB in your home folder; a list, not to scale, and slow on a big disk" width="640" height="390" loading="lazy">
+      <figcaption>The four methods below, side by side.</figcaption>
+    </figure>
 
     <h2>Method 1: Finder, one folder at a time</h2>
 
@@ -165,6 +169,10 @@
     <h2>Where the large files usually are</h2>
 
     <p>After scanning a lot of Macs, the same suspects come up nearly every time. Check these first, whichever method you use &mdash; they are also where the room for <a href="/blog/how-much-space-for-macos-27">a macOS 27 upgrade</a> usually comes from:</p>
+    <figure>
+      <img src="/blog/diagram-how-to-find-large-files-on-mac-2.svg" alt="Two lists. In plain sight: Downloads, Movies and Desktop, and virtual machine and Docker images wherever the app keeps them. In the hidden Library folder: Developer, Caches, MobileSync (iPhone and iPad backups) and Containers" width="640" height="382" loading="lazy">
+      <figcaption>The short version of the list below. More than half of it is inside the folder macOS hides.</figcaption>
+    </figure>
 
     <ul>
       <li><strong>~/Downloads</strong>: installers, disk images, zip archives you already extracted.</li>

@@ -95,6 +95,10 @@
     <p>You go to install something big, a macOS update or a game, and the installer stops: not enough free space. You check Finder, and Finder says you have plenty. Both are telling the truth. They are counting different things, and the difference has a name: purgeable space.</p>
 
     <p>Purgeable space is room macOS has promised it can make, by clearing things it considers spare. Finder counts it as available. The installer only cares what is free right now. And nothing on your Mac shows you what the purgeable part is made of, or what the rest of your disk is full of. You get two numbers and no picture.</p>
+    <figure>
+      <img src="/blog/diagram-purgeable-space-mac-1.svg" alt="One disk drawn as a bar in three parts: in use, purgeable and free now. Finder&rsquo;s Available counts purgeable plus free now. An installer counts only free now" width="640" height="350" loading="lazy">
+      <figcaption>The picture the Mac does not give you: Finder and the installer are measuring different parts of the same disk.</figcaption>
+    </figure>
 
     <p>That missing picture is the real problem, and it is what this post is about: what purgeable space is, why it does not clear when you need it, and how to see where your space actually is.</p>
 
