@@ -162,6 +162,10 @@ footer{background:var(--bg2);border-top:1px solid var(--line)}
 .compare .yes{color:#1F7A4D}.compare .no{color:#6E6E73}
 .compare .note{display:block;font-size:13px;font-weight:400;color:var(--ink2)}
 .compare .price{color:var(--ink)}
+.compare.what{min-width:0}
+.compare.what td,.compare.what thead th{text-align:left}
+.compare.what td{font-weight:400}
+.compare.what tbody th{width:32%}
 
 /* Reviews */
 .press-card{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;max-width:900px;margin:0 auto 32px;padding:32px 36px;background:#fff;border:1px solid var(--line);border-radius:20px}
@@ -390,25 +394,24 @@ footer{background:var(--bg2);border-top:1px solid var(--line)}
 <section class="section alt" id="compare">
   <div class="wrap">
     <div class="section-head reveal">
-      <p class="eyebrow">Compare</p>
-      <h2 class="section-title">Built different from the ground up.</h2>
-      <p class="section-sub">Two visualization modes, a built-in RAM monitor, delete safety guards, and zero data collection. No other disk analyzer offers this combination.</p>
+      <p class="eyebrow">At a glance</p>
+      <h2 class="section-title">What Klarity Disk does.</h2>
+      <p class="section-sub">A treemap and an icicle view of your disk, a memory monitor, guarded deletes and no data collection, for one price.</p>
     </div>
-    <p class="swipe-hint">Swipe to compare &rarr;</p>
     <div class="table-scroll reveal">
-      <table class="compare">
-        <thead><tr><th scope="col">Feature</th><th scope="col" class="k">Klarity</th><th scope="col">Typical Disk Analyzer</th><th scope="col">Typical Cleanup Suite</th></tr></thead>
+      <table class="compare what">
+        <thead><tr><th scope="col">Feature</th><th scope="col" class="k">Klarity Disk</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Treemap View</th><td class="k yes">✓</td><td class="no">✗</td><td class="no">✗</td></tr>
-          <tr><th scope="row">Icicle / Flame Graph</th><td class="k yes">✓</td><td class="no">✗</td><td class="no">✗</td></tr>
-          <tr><th scope="row">Sunburst View</th><td class="k">—</td><td class="yes">✓</td><td class="no">✗</td></tr>
-          <tr><th scope="row">Move to Trash</th><td class="k yes">✓</td><td class="no">✗</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Delete Safety Guards</th><td class="k yes">✓ <span class="note">slide-to-confirm</span></td><td class="no">✗</td><td class="no">✗</td></tr>
-          <tr><th scope="row">RAM Monitor</th><td class="k yes">✓</td><td class="no">✗</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Menu Bar Widget</th><td class="k yes">✓</td><td class="no">✗</td><td class="yes">✓</td></tr>
-          <tr><th scope="row">Theme Customization</th><td class="k yes">✓</td><td class="no">✗</td><td class="no">✗</td></tr>
-          <tr><th scope="row">One-Time Purchase</th><td class="k yes">✓</td><td class="yes">✓</td><td class="no">✗ <span class="note">(subscription)</span></td></tr>
-          <tr><th scope="row">Price</th><td class="k price">$6.99</td><td>$9.99+</td><td>$30–50/year</td></tr>
+          <tr><th scope="row">Treemap</th><td class="k">Every folder is a rectangle, sized by the space it takes.</td></tr>
+          <tr><th scope="row">Icicle</th><td class="k">The same folders as stacked bars, one level under the next.</td></tr>
+          <tr><th scope="row">Colour by age or type</th><td class="k">Five steps from “this month” to “3+ years”, or coloured by kind of file.</td></tr>
+          <tr><th scope="row">Large files</th><td class="k">A list of the biggest files in the folder you scanned.</td></tr>
+          <tr><th scope="row">Move to Trash</th><td class="k">From the map or the list. Files go to the Trash, so you can put them back.</td></tr>
+          <tr><th scope="row">Delete safety</th><td class="k">System folders are refused, and a folder of 1&nbsp;GB or more asks for a slide to confirm.</td></tr>
+          <tr><th scope="row">Memory monitor</th><td class="k">Memory in use, in the window and in the menu bar.</td></tr>
+          <tr><th scope="row">Appearance</th><td class="k">Light, dark or matched to the system, with six accent colours.</td></tr>
+          <tr><th scope="row">Privacy</th><td class="k">No network access, no account, no analytics.</td></tr>
+          <tr><th scope="row">Price</th><td class="k price">$6.99 once. No subscription.</td></tr>
         </tbody>
       </table>
     </div>
