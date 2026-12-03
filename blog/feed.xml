@@ -6,7 +6,14 @@
     <atom:link href="https://www.klaritydisk.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Plain-language guides to Mac storage: what is filling your disk and how to get space back.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <item>
+      <title>How to Clear Cache on a Mac: What Is Safe, What Comes Back</title>
+      <link>https://www.klaritydisk.com/blog/clear-cache-on-mac</link>
+      <guid isPermaLink="true">https://www.klaritydisk.com/blog/clear-cache-on-mac</guid>
+      <pubDate>Wed, 02 Dec 2026 03:30:00 +0000</pubDate>
+      <description>How to clear cache on a Mac safely: what the Caches folder holds, which are worth clearing, how to clear browser and app caches, and why they grow back.</description>
+    </item>
     <item>
       <title>How to Delete Time Machine Backups on a Mac, Safely</title>
       <link>https://www.klaritydisk.com/blog/delete-time-machine-backups-mac</link>

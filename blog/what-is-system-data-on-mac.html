@@ -169,7 +169,7 @@
     <p>These are the things I delete on my own machine without hesitating:</p>
 
     <ul>
-      <li><strong>The contents of <code>~/Library/Caches</code></strong>. Apps rebuild caches on demand. Delete the contents of the subfolders, quit the apps first where you can, and expect the first launch afterwards to be a little slower.</li>
+      <li><strong>The contents of <code>~/Library/Caches</code></strong>. Apps rebuild caches on demand (<a href="/blog/clear-cache-on-mac">how to clear cache on a Mac, safely</a>). Delete the contents of the subfolders, quit the apps first where you can, and expect the first launch afterwards to be a little slower.</li>
       <li><strong>Xcode DerivedData</strong> (<code>~/Library/Developer/Xcode/DerivedData</code>). It is build output. Your next build regenerates it.</li>
       <li><strong>Unused simulator runtimes.</strong> Remove these properly through <strong>Xcode &rarr; Settings &rarr; Components</strong> rather than deleting files by hand, so Xcode&rsquo;s bookkeeping stays consistent.</li>
       <li><strong>Old <code>~/Library/Developer/Xcode/iOS DeviceSupport</code> folders.</strong> One per iOS version you have ever debugged against; the ancient ones are dead weight. <a href="/blog/xcode-taking-up-space-mac">What each Xcode folder holds, and which ones rebuild themselves</a> goes through them one by one.</li>
