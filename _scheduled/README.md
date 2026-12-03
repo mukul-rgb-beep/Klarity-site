@@ -4,7 +4,7 @@ Each folder here is one approved post waiting for its date: `YYYY-MM-DD-<slug>/`
 `package.json`, `post.html`, `card.html` and optional `assets/`. This folder is not deployed
 (`.assetsignore`), so drafts are readable on GitHub but 404 on www.klaritydisk.com.
 
-The "Publish scheduled posts" workflow runs daily at 09:00 IST and publishes anything due.
+The "Publish scheduled posts" workflow runs daily at 09:00 IST and publishes anything due. It runs again at 12:17 and 15:47 IST, because GitHub can start a scheduled run hours late or skip it; a run with nothing due changes nothing.
 Validate locally before pushing: `python3 .github/scripts/publish.py check`.
 Preview a publish: `python3 .github/scripts/publish.py publish --date YYYY-MM-DD --dry-run`.
 Store links in a post go through the counted forwarding links in `_redirects` (`/go/nav` in the nav,

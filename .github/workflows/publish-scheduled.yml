@@ -2,7 +2,11 @@ name: Publish scheduled posts
 
 on:
   schedule:
-    - cron: "30 3 * * *"          # 09:00 IST
+    # GitHub starts scheduled runs late, sometimes by hours, and can skip one. Three runs a day give a late or
+    # skipped run two more chances. A run with nothing due changes nothing, so a post still goes out once.
+    - cron: "30 3 * * *"          # 09:00 IST: the publish time
+    - cron: "47 6 * * *"          # 12:17 IST: second try
+    - cron: "17 10 * * *"         # 15:47 IST: third try
   workflow_dispatch:
     inputs:
       dry_run:
