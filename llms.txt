@@ -46,6 +46,7 @@ Key facts:
 - [How Big Is Xcode? 4 GB App, 150+ GB of Files You Can Clear](https://www.klaritydisk.com/blog/xcode-taking-up-space-mac): How big is Xcode? The app is under 4 GB, but simulators, runtimes, device support and build files can pass 150 GB. Which are safe to clear, and how.
 - [How to Delete Time Machine Backups on a Mac, Safely](https://www.klaritydisk.com/blog/delete-time-machine-backups-mac): Time Machine backups do not belong in the Trash. How to remove old backups and local snapshots the safe way, and how to see what really fills your Mac.
 - [How to Clear Cache on a Mac: What Is Safe, What Comes Back](https://www.klaritydisk.com/blog/clear-cache-on-mac): How to clear cache on a Mac safely: what the Caches folder holds, which are worth clearing, how to clear browser and app caches, and why they grow back.
+- [How to Uninstall Apps on a Mac Completely, Leftovers Too](https://www.klaritydisk.com/blog/uninstall-apps-mac): How to uninstall apps on a Mac completely: when dragging to the Trash is enough, where apps leave files behind, and which leftovers are worth removing.
 - [All posts](https://www.klaritydisk.com/blog/)
 
 ## Optional
