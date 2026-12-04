@@ -5,8 +5,8 @@
   "inbound_links": [
     {
       "file": "blog/treemap-icicle-vs-sunburst.html",
-      "find": "This is where visualization choice makes or breaks the experience.",
-      "replace": "This is where visualization choice makes or breaks the experience, most of all on the day <a href=\"/blog/your-disk-is-almost-full-mac\">your Mac says the disk is almost full</a>."
+      "find": "This is where visualisation choice makes or breaks the experience.",
+      "replace": "This is where visualisation choice makes or breaks the experience, most of all on the day <a href=\"/blog/your-disk-is-almost-full-mac\">your Mac says the disk is almost full</a>."
     },
     {
       "file": "blog/living-with-256gb-mac.html",
