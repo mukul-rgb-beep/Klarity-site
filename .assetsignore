@@ -2,3 +2,5 @@ _scheduled
 .github
 .gitignore
 wrangler.jsonc
+.git
+.nojekyll
