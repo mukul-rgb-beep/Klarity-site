@@ -5,8 +5,8 @@
   "inbound_links": [
     {
       "file": "blog/treemap-icicle-vs-sunburst.html",
-      "find": "Every pixel represents data.",
-      "replace": "Every pixel represents data, which counts in a folder like <a href=\"/blog/application-support-folder-mac\">Application Support</a>, where one app can outweigh a hundred others."
+      "find": "When you zoom into a folder, the whole view fills with what is inside it.",
+      "replace": "When you zoom into a folder, the whole view fills with what is inside it. That counts in a folder like <a href=\"/blog/application-support-folder-mac\">Application Support</a>, where one app can outweigh a hundred others."
     },
     {
       "file": "blog/how-to-clean-up-mac-storage.html",

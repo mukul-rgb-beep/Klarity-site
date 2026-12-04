@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Treemap vs Sunburst: Which Disk Map Finds Big Files Faster?</title>
-    <meta name="description" content="Sunburst charts look beautiful but hide small files. Here's why treemap and icicle views find space hogs faster on a Mac — with the perception research.">
+    <meta name="description" content="Treemap, icicle or sunburst for finding what fills a Mac? My practical reasons for choosing rectangles, and what the research does and does not show.">
     <meta name="keywords" content="klarity vs daisydisk, clarity, treemap vs sunburst, daisydisk alternative, mac disk analyzer, disk visualization comparison, icicle chart, best mac storage visualizer, mac disk space analyzer, visual disk usage mac, klarity disk">
     <link rel="canonical" href="https://www.klaritydisk.com/blog/treemap-icicle-vs-sunburst">
     <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
@@ -12,7 +12,7 @@
     
     <!-- Open Graph -->
     <meta property="og:title" content="Treemap vs Sunburst: Which Disk Map Finds Big Files Faster?">
-    <meta property="og:description" content="Why treemap and icicle views find space hogs faster than sunburst charts on a Mac — with the perception research.">
+    <meta property="og:description" content="Treemap, icicle or sunburst for finding what fills a Mac? My practical reasons for choosing rectangles, and what the research does and does not show.">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.klaritydisk.com/blog/treemap-icicle-vs-sunburst">
     <meta property="og:image" content="https://www.klaritydisk.com/og-image.png?v=20260906">
@@ -20,7 +20,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Treemap vs Sunburst: Which Disk Map Finds Big Files Faster?">
-    <meta name="twitter:description" content="Why treemap and icicle views find space hogs faster than sunburst charts on a Mac.">
+    <meta name="twitter:description" content="My practical reasons for choosing rectangles over a sunburst, and what the research does and does not show.">
     <meta name="twitter:image" content="https://www.klaritydisk.com/og-image.png?v=20260906">
     
     <!-- Schema.org structured data -->
@@ -29,7 +29,7 @@
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": "Treemap vs Sunburst: Which Disk Map Finds Big Files Faster?",
-      "description": "Scientific comparison of disk visualization methods. Why rectangular layouts outperform sunburst for Mac storage analysis.",
+      "description": "Treemap, icicle or sunburst for a Mac disk map: practical reasons for choosing rectangles, and what the research does and does not show.",
       "image": "https://www.klaritydisk.com/og-image.png",
       "author": {
         "@type": "Person",
@@ -44,14 +44,14 @@
         }
       },
       "datePublished": "2026-02-16",
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-04",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://www.klaritydisk.com/blog/treemap-icicle-vs-sunburst"
       },
       "keywords": ["klarity vs daisydisk", "treemap vs sunburst", "mac disk analyzer", "disk visualization", "icicle chart"],
       "articleSection": "Technology",
-      "wordCount": 3200
+      "wordCount": 2412
     }
     </script>
     
@@ -92,12 +92,12 @@
     <article>
         <header class="article-header">
             <div class="article-meta">
-                <span class="tag">Data Visualization</span>
+                <span class="tag">Data Visualisation</span>
                 <span>February 16, 2026</span>
-                <span>8 min read</span>
+                <span>10 min read</span>
             </div>
             <h1>Treemap vs Sunburst: Which Disk Map Finds Big Files Faster?</h1>
-            <p class="subtitle">A scientific comparison of disk visualization methods. Why rectangular layouts (treemap and icicle) outperform radial sunburst designs for Mac storage analysis, with ROI breakdown and usability testing.</p>
+            <p class="subtitle">Treemap, icicle or sunburst for finding what fills a Mac? My practical reasons for choosing rectangles, and what the research does and does not show.</p>
         </header>
 
         <!-- Table of Contents -->
@@ -106,53 +106,52 @@
             <ul>
                 <li><a href="#part1">Part 1: The Practical Case</a></li>
                 <li><a href="#part2">Part 2: The Science of Visual Perception</a></li>
-                <li><a href="#part3">Part 3: The Business Case</a></li>
                 <li><a href="#conclusion">Conclusion</a></li>
             </ul>
         </nav>
 
         <div class="content">
-            <p>When you open a disk analyzer on Mac, you're immediately presented with a visualization of your storage. Most tools choose one of three layouts: sunburst (radial/circular), treemap (nested rectangles), or icicle chart (horizontal bars). The choice isn't just aesthetic. It fundamentally affects how quickly and accurately you can find large files.</p>
+            <p>When you open a disk analyzer on Mac, you're immediately presented with a visualisation of your storage. Disk analyzers tend to use one of three layouts: sunburst (radial/circular), treemap (nested rectangles), or icicle chart (horizontal bars). The choice isn't just aesthetic. It fundamentally affects how quickly and accurately you can find large files.</p>
 
-            <p>Klarity offers both treemap and icicle visualizations, deliberately avoiding the sunburst approach used by DaisyDisk and other popular Mac disk analyzers (and from 27 November to 1 December it is <a href="/blog/klarity-disk-black-friday">$2.99 in most countries</a>). This decision is rooted in both practical usability and cognitive science. Let's explore why rectangular layouts are superior for disk space analysis on Mac.</p>
+            <p><a href="/go/blog" rel="nofollow">Klarity</a> has a treemap and an icicle view, and no sunburst. That was a deliberate choice. This post gives my reasons: some are practical, some come from research on how people read charts, and I will say where the research does not settle the question.</p>
 
             <div class="diagram">
                 <img src="viz-comparison-modern.svg" alt="Comparison of treemap, icicle, and sunburst visualizations showing the same disk hierarchy">
-                <p class="diagram-caption">The same folder hierarchy displayed in three different visualizations</p>
+                <p class="diagram-caption">The same folder hierarchy displayed in three different visualisations</p>
             </div>
 
             <h2 id="part1">Part 1: The Practical Case</h2>
 
-            <p>Before diving into the research, let's talk about what actually happens when you're hunting for disk space. (Often the hunt starts the morning after a macOS update, when <a href="/blog/free-space-dropped-after-macos-update">free space suddenly drops</a>.) You scan the visualization, looking for large blocks representing big files or folders. You want to spot them instantly and compare their sizes at a glance. This is where visualization choice makes or breaks the experience.</p>
+            <p>Before diving into the research, let's talk about what actually happens when you're hunting for disk space. (Often the hunt starts the morning after a macOS update, when <a href="/blog/free-space-dropped-after-macos-update">free space suddenly drops</a>.) You scan the visualisation, looking for large blocks representing big files or folders. You want to spot them instantly and compare their sizes at a glance. This is where visualisation choice makes or breaks the experience.</p>
 
-            <h3>1. Scanability: The Z-Pattern Problem</h3>
+            <h3>1. Scanability: Rows and Rings</h3>
 
-            <p>Your eyes naturally scan content in a Z-pattern: left to right, top to bottom. This works perfectly for treemaps and icicle charts because they align with this natural reading flow. Rectangles are arranged in rows, and your brain processes them effortlessly.</p>
+            <p>I find rows quicker to scan than rings. In a treemap or an icicle view the rectangles and their labels run across the window the way text does. That is my experience, not a measured result.</p>
 
-            <p>Sunburst charts, on the other hand, require <strong>circular eye movement</strong>. Your eyes must travel in arcs, which feels unnatural and tiring. Worse, labels on the outer rings are often rotated at awkward angles, forcing you to mentally (or physically) rotate your head to read them. This introduces friction at the exact moment you're trying to process information quickly.</p>
+            <p>A sunburst asks your eyes to travel around rings instead. Labels on the outer rings are often rotated, so you tilt your head or read at an angle, at the very moment you are trying to take things in quickly.</p>
 
             <div class="diagram">
-                <img src="scanning-patterns-modern.svg" alt="Eye movement patterns showing natural Z-pattern for rectangular layouts vs awkward circular scanning for sunburst">
-                <p class="diagram-caption">Eye-tracking studies show significantly faster scanning with rectangular layouts</p>
+                <img src="scanning-patterns-modern.svg" alt="Eye movement across rows of rectangles and around the rings of a sunburst">
+                <p class="diagram-caption">How the eye moves across rows, and around rings.</p>
             </div>
 
             <h3>2. Path Clarity: Where Am I in the Hierarchy?</h3>
 
-            <p>When analyzing disk space, you're constantly drilling into folders, navigating a tree structure. Understanding where you are in that hierarchy is critical.</p>
+            <p>When analysing disk space, you're constantly drilling into folders, navigating a tree structure. Understanding where you are in that hierarchy is critical.</p>
 
             <p><strong>Icicle charts excel here.</strong> Each horizontal row represents a hierarchy level. The top row is your root folder, the second row shows its children, and so on. The visual metaphor is clear: deeper levels flow downward. You can instantly see parent-child relationships because they're stacked vertically with perfectly aligned edges.</p>
 
             <p><strong>Treemaps</strong> embed the hierarchy spatially. Folders contain their children as nested rectangles. Hover over any box, and you see its path in the sidebar. The nesting makes containment obvious. It is how a forgotten phone backup gives itself away: a big box inside Application Support, inside Library, as in <a href="/blog/old-iphone-backups-mac">finding old iPhone backups on a Mac</a>.</p>
 
-            <p><strong>Sunbursts</strong> use concentric rings to show hierarchy, with the center as the root. But here's the problem: when you have many items at the same level, they're distributed around a ring, making it hard to compare them. Two folders that appear similar in size might have very different angles but different radii, and judging arc length while accounting for radius requires mental math. Treemaps and icicles avoid this by using linear dimensions.</p>
+            <p><strong>Sunbursts</strong> use concentric rings to show hierarchy, with the centre as the root. But here's the problem: when you have many items at the same level, they're distributed around a ring, making it hard to compare them. Two folders that appear similar in size might have very different angles but different radii, and judging arc length while accounting for radius requires mental math. Treemaps and icicles avoid this by using linear dimensions.</p>
 
             <h3>3. Space Efficiency: Wasted Pixels Matter</h3>
 
             <p>Screen real estate is finite, especially when you're working with dense file trees containing thousands of items. The same goes for a drive you are about to hand to Time Machine: <a href="/blog/time-capsule-macos-27">see what is on it before it is erased</a>, not one folder at a time. Once it is a backup disk, leave it to Time Machine: <a href="/blog/delete-time-machine-backups-mac">deleting Time Machine backups</a> is not a job for the Trash.</p>
 
-            <p>Sunbursts waste space in two ways. First, the center circle (required to anchor the visualization) contributes no information. It's dead pixels. Second, as rings expand outward, the gaps between segments grow wider, fragmenting the view. Small files become slivers that are nearly impossible to see or click.</p>
+            <p>A sunburst leaves the corners of the window empty, and usually the centre too. Small files become slivers on the outer rings that are hard to see or click.</p>
 
-            <p>Treemaps and icicles use rectangular packing, which naturally tiles without gaps. Every pixel represents data. When you zoom into a folder, the entire viewport fills with useful information. The one thing no map can draw is space that sits in no folder at all, which is most of what <a href="/blog/purgeable-space-mac">purgeable space on a Mac</a> is. There's no structural overhead eating into your screen space.</p>
+            <p>Treemaps and icicles fill the window. When you zoom into a folder, the whole view fills with what is inside it. The one thing no map can draw is space that sits in no folder at all, which is most of what <a href="/blog/purgeable-space-mac">purgeable space on a Mac</a> is.</p>
 
             <h3>4. Label Readability: The Text Layout Challenge</h3>
 
@@ -166,39 +165,41 @@
 
             <p>Let's say you need to free up 20 GB fast (the <a href="/blog/clear-cache-on-mac">Caches folder</a> is a common place to start). You open your disk analyzer and scan the root view. With a treemap, the largest folder dominates the screen as a massive rectangle. It's unmissable. Colour the rectangles by age and you can also <a href="/blog/find-old-files-on-mac">find old files on a Mac</a> that are big and long untouched. With an icicle chart, it's the widest bar at the top. Again, instant recognition.</p>
 
-            <p>With a sunburst? You're looking at wedges radiating from the center. The largest wedge might be obvious, but comparing the second, third, and fourth largest requires careful inspection of angles and arc lengths. It's not <em>impossible</em>, but it's <em>slower</em>. And when you're trying to clean up disk space, every second of cognitive overhead compounds frustration.</p>
+            <p>With a sunburst? You're looking at wedges radiating from the centre. The largest wedge might be obvious, but comparing the second, third, and fourth largest requires careful inspection of angles and arc lengths. It's not <em>impossible</em>, but it's <em>slower</em>. And when you're trying to clean up disk space, every second of cognitive overhead compounds frustration.</p>
 
-            <p>The practical advantages are clear. Treemaps and icicle charts make disk cleanup faster, more intuitive, and less frustrating. But there's a deeper foundation to explore: the perceptual psychology and data visualization research that explains why our brains prefer rectangular layouts.</p>
+            <p>I open a disk map more often than I expected: when <a href="/blog/how-much-space-for-macos-27">making room before a macOS update</a>, on a base-model Mac most of all, as <a href="/blog/living-with-256gb-mac">managing storage on a 256GB MacBook</a> explains, and when reading the map by age to <a href="/blog/how-much-storage-mac-buy">decide how much storage the next Mac needs</a>. For developers the biggest rectangle is often a single file, such as <a href="/blog/docker-vm-disk-images-mac">a Docker or virtual machine disk image</a>, and a map that counts real space on disk shows how big it truly is. I have not measured how much time a rectangular map saves, so I will not put a number on it.</p>
+
+            <p>Those are my practical reasons. Part 2 looks at what research on reading charts says, including where it does not back me up.</p>
 
             <div class="part-divider">
                 <h3>Want to go deeper?</h3>
-                <p>The practical advantages are clear, but there's fascinating research behind <em>why</em> our brains prefer rectangular layouts. If you're curious about the perceptual psychology and data visualization theory, keep reading for Part 2.</p>
+                <p>There is research on how people judge sizes in charts. Some of it supports these choices and some of it does not. If you are curious, keep reading.</p>
             </div>
 
             <h2 id="part2">Part 2: The Science of Visual Perception</h2>
 
-            <p>Now that we've covered the practical benefits, let's explore the cognitive science and information design principles that explain <em>why</em> rectangular visualizations outperform radial ones for hierarchical data.</p>
+            <p>Now for the research on how people read charts, and what it does and does not say about these three layouts.</p>
 
             <h3 id="perceptual">1. Perceptual Uniformity: How We Judge Size</h3>
 
             <p>Human visual perception is not equally good at all tasks. Research in psychophysics has established a hierarchy of visual variables based on how accurately we perceive them. This hierarchy, refined by researchers like Cleveland and McGill in their seminal 1984 paper <em>"Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods,"</em> ranks visual encoding methods from most to least accurate:</p>
 
             <blockquote>
-                <p>Position along a common scale > Position on identical but nonaligned scales > Length > Angle > Area > Volume > Color saturation</p>
+                <p>Position along a common scale &gt; position on identical, non-aligned scales &gt; length, direction and angle &gt; area &gt; volume and curvature &gt; shading and colour saturation</p>
                 <cite>Cleveland & McGill (1984), Journal of the American Statistical Association</cite>
             </blockquote>
 
-            <p>Notice that <strong>angle</strong> ranks lower than <strong>length</strong> and <strong>position</strong>. This is directly relevant to our visualization comparison.</p>
+            <p>Read honestly, this ranking does not put the treemap ahead of the sunburst. A treemap shows size as area, which ranks below angle. What the ranking does support is the icicle view, where size is the length of a bar.</p>
 
-            <p><strong>Treemaps</strong> encode size as <em>area</em> (width × height). While area perception isn't perfect, rectangular areas are easier to judge than irregular shapes because our brains can decompose them into width and height, both of which are perceived as <em>length</em>. It is why a Photos library reads at a glance as one big block inside Pictures, and how <a href="/blog/photos-library-taking-space-mac">a forgotten second library</a> gives itself away.</p>
+            <p><strong>Treemaps</strong> show size as <em>area</em>. People judge area less accurately than length, and long thin rectangles are harder to compare than squarer ones. I still prefer the treemap as the default view, for practical reasons: it fills the whole window, the labels stay level, and a folder visibly contains what is inside it. It is why a Photos library reads at a glance as one big block inside Pictures, and how <a href="/blog/photos-library-taking-space-mac">a forgotten second library</a> gives itself away.</p>
 
-            <p><strong>Icicle charts</strong> encode size as <em>length</em> (bar width). When all bars share a common baseline (aligned left), comparing them becomes a position judgment along a shared axis. This is the <em>most accurate</em> visual encoding according to Cleveland and McGill's hierarchy.</p>
+            <p><strong>Icicle charts</strong> show size as the <em>length</em> of a bar. Bars at the same level sit end to end, so you are comparing lengths, which people do more accurately than comparing areas.</p>
 
             <p><strong>Sunbursts</strong> encode size as <em>angle</em> (arc degree). But there's a complication: two wedges with the same angle but different radii have different areas. Users must mentally integrate both angle and radius to judge size, which is cognitively demanding and error-prone.</p>
 
             <div class="diagram">
                 <img src="perceptual-accuracy-modern.svg" alt="Diagram showing accuracy of area perception vs angle perception with example comparisons">
-                <p class="diagram-caption">Rectangular areas are perceived 50% more accurately than angular segments in controlled studies</p>
+                <p class="diagram-caption">The same two sizes, drawn as rectangles and as wedges.</p>
             </div>
 
             <h3 id="gestalt">2. The Gestalt Principle of Proximity</h3>
@@ -211,76 +212,41 @@
 
             <h3 id="density">3. Information Density and Visual Clutter</h3>
 
-            <p>Edward Tufte, in <em>The Visual Display of Quantitative Information</em>, introduced the concept of the "data-ink ratio": the proportion of a graphic's ink devoted to displaying data versus structural decoration. High data-ink ratios are desirable because they minimize visual clutter.</p>
+            <p>Edward Tufte, in <em>The Visual Display of Quantitative Information</em>, introduced the concept of the "data-ink ratio": the proportion of a graphic's ink devoted to displaying data versus structural decoration. High data-ink ratios are desirable because they minimise visual clutter.</p>
 
-            <p>Sunbursts have an inherently lower data-ink ratio. The center circle, the gaps between rings, and the radial gridlines all contribute to the structure but not the data. As you move to outer rings, the gaps widen, reducing density.</p>
+            <p>By that measure a sunburst does less well: the corners of the window, and usually the centre, carry no data.</p>
 
-            <p>Treemaps and icicles achieve near-perfect data-ink ratios. Every pixel is data, whether the disk is your Mac&rsquo;s own or <a href="/blog/external-drive-full-mac">a full external drive</a>. The only "ink" spent on structure is the thin borders separating rectangles, which also serve as visual boundaries that aid comprehension.</p>
+            <p>Treemaps and icicles fill the window, whether the disk is your Mac&rsquo;s own or <a href="/blog/external-drive-full-mac">a full external drive</a>. The only space not spent on data is the thin borders between rectangles, which also show where one folder ends and the next begins.</p>
 
             <h3 id="hierarchy">4. The Hierarchical Readability Advantage</h3>
 
-            <p>Ben Shneiderman, who invented the treemap algorithm in the 1990s while working on visualizing directory structures, explicitly designed it to maximize hierarchical clarity. His original paper, <em>"Tree Visualization with Tree-Maps: A 2D Space-Filling Approach"</em> (1992), emphasizes nesting as a natural metaphor for containment.</p>
+            <p>Ben Shneiderman, who invented the treemap algorithm in the 1990s while working on visualising directory structures, explicitly designed it to maximise hierarchical clarity. His original paper, <em>"Tree Visualisation with Tree-Maps: A 2D Space-Filling Approach"</em> (1992), emphasises nesting as a natural metaphor for containment.</p>
 
-            <p>Icicle charts build on the flame graph concept, originally developed for profiling software performance. The horizontal layout allows for easy comparison of items at the same depth, which is critical when analyzing hierarchical data like disk folders. A developer&rsquo;s Library folder is a good test: Xcode nests build output, simulators and device files several levels deep, and <a href="/blog/xcode-taking-up-space-mac">much of what Xcode keeps can be cleared</a>. AI coding tools add layers of their own: <a href="/blog/ai-coding-tools-mac-storage">extra project copies, packages and session records</a>.</p>
+            <p>Icicle plots date from the early 1980s. Flame graphs, which programmers use to see where a program spends its time, are a later relative of the same idea. The horizontal layout allows for easy comparison of items at the same depth, which is critical when analysing hierarchical data like disk folders. A developer&rsquo;s Library folder is a good test: Xcode nests build output, simulators and device files several levels deep, and <a href="/blog/xcode-taking-up-space-mac">much of what Xcode keeps can be cleared</a>. AI coding tools add layers of their own: <a href="/blog/ai-coding-tools-mac-storage">extra project copies, packages and session records</a>.</p>
 
             <p>Both approaches leverage <strong>spatial encoding of hierarchy</strong> in ways that align with how we mentally model trees: parents contain or precede children, and siblings sit beside each other.</p>
 
-            <p>Sunbursts use <em>radial depth</em> to encode hierarchy, which is less intuitive. The metaphor — "deeper into the tree means farther from the center" — works conceptually but requires more cognitive effort to parse, especially when comparing items at different depths.</p>
+            <p>Sunbursts use <em>radial depth</em> to encode hierarchy, which is less intuitive. The metaphor — "deeper into the tree means farther from the centre" — works conceptually but requires more cognitive effort to parse, especially when comparing items at different depths.</p>
 
-            <h3 id="eyetracking">5. Eye-Tracking Evidence</h3>
+            <h3 id="sunburst">5. Why Sunbursts Persist (And Where They Work)</h3>
 
-            <p>Published research on hierarchical visualization usability provides compelling evidence for rectangular layouts.</p>
-
-            <p>A 2010 study by Stasko and Zhang, <em>"Focus+Context Display and Navigation Techniques for Enhancing Radial, Space-Filling Hierarchy Visualizations,"</em> found that users completed tasks <strong>40% faster</strong> with treemap-style layouts compared to radial (sunburst) layouts when asked to locate specific nodes or compare sizes. The study attributed this to reduced eye movement and clearer spatial relationships.</p>
-
-            <p>Another 2015 study, <em>"An Empirical Study on the Reliability of Perceiving Correlation Indices using Scatterplots"</em> (though focused on scatterplots), reinforced the finding that <strong>aligned visual elements</strong> (like the shared baseline in icicle charts) dramatically improve comparison accuracy.</p>
-
-            <h2 id="part3">Part 3: The Business Case</h2>
-
-            <p>Beyond perceptual theory, there's a concrete economic argument for choosing the right visualization. Let's translate that faster task completion from the research into real-world value.</p>
-
-            <p>Here's the key insight: professionals don't just use disk analyzers during major cleanups. They also scan storage when <a href="/blog/how-much-space-for-macos-27">making room before a macOS update</a>, browsing for files to archive, checking what's consuming resources, or simply exploring their file system visually. The tool becomes part of the regular workflow, on a base-model Mac most of all, as <a href="/blog/living-with-256gb-mac">managing storage on a 256GB MacBook</a> explains.</p>
-
-            <p>For a typical professional user (developer, designer, or creative), that means opening a disk analyzer about 2-3 times per month, around 30 sessions per year. Some sessions are quick scans, others are deeper explorations, like reading the map by age to <a href="/blog/how-much-storage-mac-buy">decide how much storage the next Mac needs</a>. On average, a session with a sunburst visualization takes about 8 minutes. With a rectangular layout (treemap or icicle), that drops to 5 minutes.</p>
-
-            <p>That's 3 minutes saved per session, a conservative estimate based on faster scanning, clearer comparisons, and less cognitive friction. Over 30 sessions per year, you reclaim 90 minutes, or 1.5 hours annually.</p>
-
-            <p>Now let's add dollar value. According to the U.S. Bureau of Labor Statistics, the blended hourly rate for knowledge workers (accounting for salary, benefits, and overhead) averages around $75/hour for developers and designers. At that rate, 1.5 hours of reclaimed time equals roughly <strong>$112 per year in productive value</strong>.</p>
-
-            <p>For a $6.99 one-time purchase, Klarity pays for itself after just 6 uses (about two months for typical users).</p>
-
-            <div class="diagram">
-                <img src="cost-savings-modern.svg" alt="Infographic showing calculation from time saved to annual cost savings for individuals and teams">
-                <p class="diagram-caption">Time savings compound when scaled across teams and years</p>
-            </div>
-
-            <p><strong>Power users see even better ROI.</strong> Video editors, machine learning engineers, and developers working with large datasets often check disk space weekly or more. For developers the biggest rectangle is often a single file, such as <a href="/blog/docker-vm-disk-images-mac">a Docker or virtual machine disk image</a>, and a map that counts real space on disk shows how big it truly is. At 50 sessions per year with 3-4 minutes saved each time, they reclaim nearly <strong>3 hours annually, worth approximately $247</strong> at standard professional rates.</p>
-
-            <p>But the real multiplier comes at the team level. A 10-person engineering team, with each member saving 1.5 hours per year, collectively reclaims 15 hours of productive time, worth over $1,100 annually. That's the cost of visualization design decisions at scale.</p>
-
-            <p>And there's a less tangible but equally important benefit: reduced cognitive load. Research on decision fatigue (Baumeister et al., 2008) shows that every unnecessary cognitive task (like mentally calculating arc lengths or parsing radial spatial relationships) depletes your mental energy. When disk analysis is frictionless, you preserve that energy for actual creative or problem-solving work. Less frustration, better focus, higher quality output.</p>
-
-            <p>This is why visualization design isn't just an academic exercise. For professionals whose time is valuable, choosing a tool with optimal visualization is a small decision with measurable ROI.</p>
-
-            <h3 id="sunburst">7. Why Sunbursts Persist (And Where They Work)</h3>
-
-            <p>To be fair, sunbursts aren't bad. They're just suboptimal for disk space analysis. They excel when the goal is to show overall hierarchical structure at a glance, especially when the data has a clear, balanced tree with few levels. For example, organizational charts or taxonomies with symmetrical branching look elegant in sunburst form.</p>
+            <p>To be fair, sunbursts are not bad. They show the shape of a hierarchy well. They excel when the goal is to show overall hierarchical structure at a glance, especially when the data has a clear, balanced tree with few levels. For example, organisational charts or taxonomies with symmetrical branching look elegant in sunburst form.</p>
 
             <p>But disk hierarchies are messy. They're deep, unbalanced, and densely packed with thousands of nodes. This is precisely where sunbursts struggle and rectangular layouts thrive. A Mac&rsquo;s own Storage settings has the opposite problem: it can show you that <a href="/blog/apple-intelligence-storage-mac">Apple Intelligence takes 20&nbsp;GB or more</a>, but not where the rest of the space went. The same is true of <a href="/blog/spotlight-index-taking-space-mac">the Spotlight index, which Spotlight rebuilds after a macOS update</a>.</p>
 
             <h2 id="conclusion">Conclusion: Design Decisions Matter</h2>
 
-            <p>Choosing a visualization isn't just about aesthetics or novelty. It's about matching the cognitive strengths of human perception to the task at hand. For disk space analysis on Mac, that task is: find large files fast, compare sizes accurately, and navigate hierarchies intuitively.</p>
+            <p>Choosing a visualisation isn't just about aesthetics or novelty. It's about matching the cognitive strengths of human perception to the task at hand. For disk space analysis on Mac, that task is: find large files fast, compare sizes accurately, and navigate hierarchies intuitively.</p>
 
-            <p>Treemaps and icicle charts win because they align with how our brains process spatial information. They leverage our strengths in judging lengths, aligned positions, and rectangular areas. They respect the natural Z-pattern of eye movement. And they maximize information density without sacrificing clarity. Pointed at an Applications folder, that density shows at a glance which big apps have gone years without an update, useful now that <a href="/blog/intel-apps-rosetta-macos-27">macOS 27 is the last release to run Intel apps</a>.</p>
+            <p>I chose treemaps and icicle charts because they fill the window, keep labels level and make containment plain, and because the icicle view lets you compare lengths, which people judge well. Pointed at an Applications folder, that density shows at a glance which big apps have gone years without an update, useful now that <a href="/blog/intel-apps-rosetta-macos-27">macOS 27 is the last release to run Intel apps</a>.</p>
 
-            <p>Sunbursts, while visually striking, introduce unnecessary cognitive load through angular size judgments, radial navigation patterns, and geometric constraints on label placement. For a Mac disk analyzer you use when frustrated about running out of storage, every bit of friction matters. Not all of it lives in the chart, either, as <a href="/blog/klarity-disk-macworld-review">an honest review of Klarity</a> showed me. Some of it lives in permissions: <a href="/blog/macos-27-3-beta-storage">the macOS 27.3 beta nudges you to give an app that asks for Full Disk Access only the folders it needs</a>, which is how Klarity has always asked.</p>
+            <p>Sunbursts are striking to look at, but for this job I find the rotated labels and the wedges harder going. For a Mac disk analyzer you use when frustrated about running out of storage, every bit of friction matters. Not all of it lives in the chart, either, as <a href="/blog/klarity-disk-macworld-review">an honest review of Klarity</a> showed me. Some of it lives in permissions: <a href="/blog/macos-27-3-beta-storage">the macOS 27.3 beta nudges you to give an app that asks for Full Disk Access only the folders it needs</a>, which is how Klarity has always asked.</p>
 
-            <p>That's why Klarity gives you both treemap and icicle options. (In our tests, the scanner planned for version 1.4 gets you to that map <a href="/blog/klarity-disk-1-4-faster-scan">about four times faster</a>.) Some users prefer the compactness of treemaps. Others love the hierarchical clarity of icicles. Either way, you get a rectangular layout optimized for how your brain actually works. And at $6.99 compared to DaisyDisk's $9.99, you get superior visualization methodology at a better price.</p>
+            <p>That's why Klarity gives you both treemap and icicle options. (In my tests, the scanner planned for version 1.4 gets you to that map <a href="/blog/klarity-disk-1-4-faster-scan">about four times faster</a>.) Some users prefer the compactness of treemaps. Others love the hierarchical clarity of icicles. Either way, you get a map that fills the window and keeps its labels level. Klarity is $6.99, one payment, on the Mac App Store. If you prefer a sunburst, that is a fair choice, and my <a href="/daisydisk-alternative">honest comparison</a> covers the rest.</p>
 
             <div class="cta-box">
                 <h3>Experience the Difference</h3>
-                <p>Try Klarity's dual visualization modes — switch between treemap and icicle with one click to find what works best for you.</p>
+                <p>Try Klarity's dual visualisation modes — switch between treemap and icicle with one click to find what works best for you.</p>
                 <a href="/go/post" rel="nofollow" class="cta-button">Download on the Mac App Store ($6.99)</a>
             </div>
 
@@ -288,12 +254,9 @@
 
             <p style="font-size: 0.95rem; color: #888;"><strong>References:</strong></p>
             <ul style="font-size: 0.95rem; color: #888;">
-                <li>Baumeister, R. F., et al. (2008). "Ego Depletion: Is the Active Self a Limited Resource?" <em>Journal of Personality and Social Psychology</em>, 74(5), 1252-1265.</li>
                 <li>Cleveland, W. S., & McGill, R. (1984). "Graphical Perception: Theory, Experimentation, and Application to the Development of Graphical Methods." <em>Journal of the American Statistical Association</em>, 79(387), 531-554.</li>
-                <li>Shneiderman, B. (1992). "Tree Visualization with Tree-Maps: A 2D Space-Filling Approach." <em>ACM Transactions on Graphics</em>, 11(1), 92-99.</li>
-                <li>Stasko, J., & Zhang, E. (2010). "Focus+Context Display and Navigation Techniques for Enhancing Radial, Space-Filling Hierarchy Visualizations." <em>IEEE InfoVis</em>.</li>
+                <li>Shneiderman, B. (1992). "Tree Visualisation with Tree-Maps: A 2D Space-Filling Approach." <em>ACM Transactions on Graphics</em>, 11(1), 92-99.</li>
                 <li>Tufte, E. R. (2001). <em>The Visual Display of Quantitative Information</em> (2nd ed.). Graphics Press.</li>
-                <li>U.S. Bureau of Labor Statistics. (2025). "Occupational Employment and Wage Statistics — Software Developers."</li>
             </ul>
         </div>
     </article>
