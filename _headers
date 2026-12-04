@@ -22,3 +22,17 @@
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
+# Images are cached for one week (t43, 4 Dec 2026). HTML keeps Cloudflare's default
+# (public, max-age=0, must-revalidate): no rule below matches a page.
+# One rule per extension, so no file matches two rules (two matching Cache-Control values
+# would be joined with a comma into conflicting directives). A replaced image under the same
+# address can show old for up to a week: give a changed image a new file name.
+/*.webp
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=604800
+/*.svg
+  Cache-Control: public, max-age=604800
+/*.ico
+  Cache-Control: public, max-age=604800
