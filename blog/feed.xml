@@ -6,7 +6,14 @@
     <atom:link href="https://www.klaritydisk.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Plain-language guides to Mac storage: what is filling your disk and how to get space back.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Group Containers on a Mac: What Is Safe to Delete?</title>
+      <link>https://www.klaritydisk.com/blog/group-containers-mac</link>
+      <guid isPermaLink="true">https://www.klaritydisk.com/blog/group-containers-mac</guid>
+      <pubDate>Tue, 08 Dec 2026 03:30:00 +0000</pubDate>
+      <description>Group Containers holds real app data: Outlook mail, Notes, chat app data. What the folder is, why it grows, and which parts are safe to delete on a Mac.</description>
+    </item>
     <item>
       <title>How to Uninstall Apps on a Mac Completely, Leftovers Too</title>
       <link>https://www.klaritydisk.com/blog/uninstall-apps-mac</link>

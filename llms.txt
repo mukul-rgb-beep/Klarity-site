@@ -47,6 +47,7 @@ Key facts:
 - [How to Delete Time Machine Backups on a Mac, Safely](https://www.klaritydisk.com/blog/delete-time-machine-backups-mac): Time Machine backups do not belong in the Trash. How to remove old backups and local snapshots the safe way, and how to see what really fills your Mac.
 - [How to Clear Cache on a Mac: What Is Safe, What Comes Back](https://www.klaritydisk.com/blog/clear-cache-on-mac): How to clear cache on a Mac safely: what the Caches folder holds, which are worth clearing, how to clear browser and app caches, and why they grow back.
 - [How to Uninstall Apps on a Mac Completely, Leftovers Too](https://www.klaritydisk.com/blog/uninstall-apps-mac): How to uninstall apps on a Mac completely: when dragging to the Trash is enough, where apps leave files behind, and which leftovers are worth removing.
+- [Group Containers on a Mac: What Is Safe to Delete?](https://www.klaritydisk.com/blog/group-containers-mac): Group Containers holds real app data: Outlook mail, Notes, chat app data. What the folder is, why it grows, and which parts are safe to delete on a Mac.
 - [All posts](https://www.klaritydisk.com/blog/)
 
 ## Optional

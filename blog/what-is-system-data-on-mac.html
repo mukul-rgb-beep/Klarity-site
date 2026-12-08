@@ -115,7 +115,7 @@
       <li><strong>Time Machine local snapshots</strong> &mdash; APFS snapshots kept on your internal disk between backups. If those backups go to a Time Capsule, note that <a href="/blog/time-capsule-macos-27">macOS 27 no longer supports it</a>. Disk Utility lists them: choose View &rarr; Show APFS Snapshots.</li>
       <li><strong>Swap and the sleep image</strong> &mdash; virtual memory files in <code>/private/var/vm</code>, sized by how much RAM pressure your Mac is under.</li>
       <li><strong>Spotlight indexes</strong>, mail attachments, browser profiles and disk images. Messages attachments have their own category in Storage settings; <a href="/blog/messages-taking-up-space-mac">here is how to shrink Messages safely</a>.</li>
-      <li><strong>Container data for sandboxed apps</strong> &mdash; <code>~/Library/Containers</code> and <code>~/Library/Group Containers</code>, where App Store apps keep their real data.</li>
+      <li><strong>Container data for sandboxed apps</strong> &mdash; <code>~/Library/Containers</code> and <code>~/Library/Group Containers</code>, where App Store apps keep their real data. <a href="/blog/group-containers-mac">What Group Containers is, and what is safe to delete</a>, has its own guide.</li>
     </ul>
 
     <p>Notice how much of that lives in one place: <code>~/Library</code>, the Library folder inside your home folder. That is where you should look first.</p>
