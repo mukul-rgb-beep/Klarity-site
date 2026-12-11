@@ -110,7 +110,7 @@
 
     <ul>
       <li><strong>App caches</strong> &mdash; mostly <code>~/Library/Caches</code>, where apps keep downloaded data they can regenerate.</li>
-      <li><strong>Logs and app support data</strong> &mdash; diagnostic logs and the working files apps keep in Application Support.</li>
+      <li><strong>Logs and app support data</strong> &mdash; diagnostic logs and the working files apps keep in <a href="/blog/application-support-folder-mac">Application Support</a>.</li>
       <li><strong>Xcode</strong> &mdash; <code>~/Library/Developer</code>: DerivedData build output, simulators and device support files. If you write software, this is usually the biggest single item. The simulator runtimes themselves sit in a protected system location and are managed from Xcode.</li>
       <li><strong>Time Machine local snapshots</strong> &mdash; APFS snapshots kept on your internal disk between backups. If those backups go to a Time Capsule, note that <a href="/blog/time-capsule-macos-27">macOS 27 no longer supports it</a>. Disk Utility lists them: choose View &rarr; Show APFS Snapshots.</li>
       <li><strong>Swap and the sleep image</strong> &mdash; virtual memory files in <code>/private/var/vm</code>, sized by how much RAM pressure your Mac is under.</li>

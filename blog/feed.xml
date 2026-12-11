@@ -6,7 +6,14 @@
     <atom:link href="https://www.klaritydisk.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Plain-language guides to Mac storage: what is filling your disk and how to get space back.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Application Support on a Mac: Is It Safe to Delete?</title>
+      <link>https://www.klaritydisk.com/blog/application-support-folder-mac</link>
+      <guid isPermaLink="true">https://www.klaritydisk.com/blog/application-support-folder-mac</guid>
+      <pubDate>Fri, 11 Dec 2026 03:30:00 +0000</pubDate>
+      <description>What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.</description>
+    </item>
     <item>
       <title>Group Containers on a Mac: What Is Safe to Delete?</title>
       <link>https://www.klaritydisk.com/blog/group-containers-mac</link>

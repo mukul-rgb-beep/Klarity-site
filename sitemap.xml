@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.klaritydisk.com/</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.klaritydisk.com/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.klaritydisk.com/daisydisk-alternative</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://www.klaritydisk.com/changelog</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.klaritydisk.com/guide</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -9,13 +9,14 @@
   <url><loc>https://www.klaritydisk.com/terms</loc><lastmod>2026-09-06</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.klaritydisk.com/age-suitability</loc><lastmod>2026-09-06</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://www.klaritydisk.com/press</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://www.klaritydisk.com/blog/</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.klaritydisk.com/blog/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.klaritydisk.com/blog/application-support-folder-mac</loc><lastmod>2026-12-11</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/group-containers-mac</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/uninstall-apps-mac</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/clear-cache-on-mac</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/delete-time-machine-backups-mac</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/klarity-disk-1-4-faster-scan</loc><lastmod>2026-11-30</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.klaritydisk.com/blog/messages-taking-up-space-mac</loc><lastmod>2026-11-27</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.klaritydisk.com/blog/messages-taking-up-space-mac</loc><lastmod>2026-12-11</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/ai-coding-tools-mac-storage</loc><lastmod>2026-11-26</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/spotlight-index-taking-space-mac</loc><lastmod>2026-11-25</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/how-much-storage-mac-buy</loc><lastmod>2026-11-24</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
@@ -38,9 +39,9 @@
   <url><loc>https://www.klaritydisk.com/blog/klarity-1-3-one-time-disk-access</loc><lastmod>2026-11-22</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/mac-storage-full-after-update</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/why-i-built-klarity</loc><lastmod>2026-11-30</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.klaritydisk.com/blog/treemap-icicle-vs-sunburst</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.klaritydisk.com/blog/treemap-icicle-vs-sunburst</loc><lastmod>2026-12-11</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/building-liquid-glass-ui-macos</loc><lastmod>2026-09-06</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.klaritydisk.com/blog/what-is-system-data-on-mac</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://www.klaritydisk.com/blog/how-to-clean-up-mac-storage</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.klaritydisk.com/blog/what-is-system-data-on-mac</loc><lastmod>2026-12-11</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://www.klaritydisk.com/blog/how-to-clean-up-mac-storage</loc><lastmod>2026-12-11</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
   <url><loc>https://www.klaritydisk.com/blog/how-to-find-large-files-on-mac</loc><lastmod>2026-12-08</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 </urlset>

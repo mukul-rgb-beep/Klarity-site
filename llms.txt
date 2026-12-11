@@ -48,6 +48,7 @@ Key facts:
 - [How to Clear Cache on a Mac: What Is Safe, What Comes Back](https://www.klaritydisk.com/blog/clear-cache-on-mac): How to clear cache on a Mac safely: what the Caches folder holds, which are worth clearing, how to clear browser and app caches, and why they grow back.
 - [How to Uninstall Apps on a Mac Completely, Leftovers Too](https://www.klaritydisk.com/blog/uninstall-apps-mac): How to uninstall apps on a Mac completely: when dragging to the Trash is enough, where apps leave files behind, and which leftovers are worth removing.
 - [Group Containers on a Mac: What Is Safe to Delete?](https://www.klaritydisk.com/blog/group-containers-mac): Group Containers holds real app data: Outlook mail, Notes, chat app data. What the folder is, why it grows, and which parts are safe to delete on a Mac.
+- [Application Support on a Mac: Is It Safe to Delete?](https://www.klaritydisk.com/blog/application-support-folder-mac): What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.
 - [All posts](https://www.klaritydisk.com/blog/)
 
 ## Optional
