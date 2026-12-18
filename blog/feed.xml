@@ -6,7 +6,14 @@
     <atom:link href="https://www.klaritydisk.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Plain-language guides to Mac storage: what is filling your disk and how to get space back.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Downloads Folder Taking Up Space on a Mac? Clear It Safely</title>
+      <link>https://www.klaritydisk.com/blog/downloads-folder-taking-up-space-mac</link>
+      <guid isPermaLink="true">https://www.klaritydisk.com/blog/downloads-folder-taking-up-space-mac</guid>
+      <pubDate>Fri, 18 Dec 2026 03:30:00 +0000</pubDate>
+      <description>Why the Mac Downloads folder grows to gigabytes, how to find the big and old files in it fast, and what to check before you move anything to the Trash.</description>
+    </item>
     <item>
       <title>How to See Folder Sizes on a Mac: 4 Ways That Work</title>
       <link>https://www.klaritydisk.com/blog/how-to-see-folder-sizes-on-mac</link>
