@@ -51,6 +51,7 @@ Key facts:
 - [Application Support on a Mac: Is It Safe to Delete?](https://www.klaritydisk.com/blog/application-support-folder-mac): What the Application Support folder on a Mac holds, why it grows to tens of gigabytes, which folders in it are safe to delete, and which to always keep.
 - [How to See Folder Sizes on a Mac: 4 Ways That Work](https://www.klaritydisk.com/blog/how-to-see-folder-sizes-on-mac): Finder hides folder sizes until you ask. Four ways to see them on a Mac, from one Finder setting to a map of the whole disk, and why the numbers differ.
 - [Downloads Folder Taking Up Space on a Mac? Clear It Safely](https://www.klaritydisk.com/blog/downloads-folder-taking-up-space-mac): Why the Mac Downloads folder grows to gigabytes, how to find the big and old files in it fast, and what to check before you move anything to the Trash.
+- [Mac Says “Your Disk Is Almost Full”? What to Do First](https://www.klaritydisk.com/blog/your-disk-is-almost-full-mac): Your Mac says the disk is almost full. What to do first: the quick wins Apple recommends, what not to delete, and how to find what took the space.
 - [All posts](https://www.klaritydisk.com/blog/)
 
 ## Optional

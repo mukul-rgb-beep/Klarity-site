@@ -91,7 +91,7 @@
 
     <p>Look at Xcode in your Applications folder and it seems reasonable: on my Mac, Xcode 27.1 takes under 4&nbsp;GB. That number hides most of the cost. Everything Xcode makes while you work, the build output, the simulators, the files it copies off your iPhone, lives somewhere else, mostly in a folder macOS hides from you: <strong>Developer</strong>, inside the Library folder in your home folder.</p>
 
-    <p>Storage settings will not tell you much about it. It shows one number, often folded into the grey System Data bar, with no breakdown and no dates. So the space grows quietly, project by project and iOS version by iOS version, until the disk is full and you cannot see why.</p>
+    <p>Storage settings will not tell you much about it. It shows one number, often folded into the grey System Data bar, with no breakdown and no dates. So the space grows quietly, project by project and iOS version by iOS version, until the disk is full and you cannot see why. (If the warning is already on screen, here is <a href="/blog/your-disk-is-almost-full-mac">what to do first when your disk is almost full</a>.)</p>
 
     <p>When I measured my own Mac for this post, the total was startling. The device support folder held <strong>63&nbsp;GB</strong>, the simulators <strong>49&nbsp;GB</strong>, build output another <strong>7&nbsp;GB</strong>, and the simulator runtimes, which live in a system folder of their own, <strong>34&nbsp;GB</strong>. More than 150&nbsp;GB in all, about forty times the size of Xcode itself. Most of it can go. The trick is seeing which parts.</p>
 
